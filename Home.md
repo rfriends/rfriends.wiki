@@ -26,23 +26,15 @@ rfriends3のインストール手順 （macOS編）
 https://rfriends.hatenablog.com/entry/2023/07/12/075527  
   
 ## ３．Linux  
-### 3.1 Ubuntu/debian（lighttpd+samba）Update！  
+### 3.1 Ubuntu/debian（lighttpd+samba）  
 rfriends3のインストール手順 (Ubuntu/debian+lighttpd+samba編)  
 https://rfriends.hatenablog.com/entry/2024/02/23/173528  
   
-### 3.2 Ubuntu/debian  
-rfriends3のインストール手順 (Ubuntu/debian編)  
-https://rfriends.hatenablog.com/entry/2023/06/21/154914  
+### 3.2 CentOS Stream 9   
+[GitHub - rfriends/rfriends_stream9 ](https://github.com/rfriends/rfriends_stream9) 
   
-### 3.3 Ubuntu/debian（lighttpd）  
-rfriends3のインストール手順 (Ubuntu/debian + lighttpd編)  
-https://rfriends.hatenablog.com/entry/2023/08/13/193047  
-  
-### 3.4 CentOS Stream 9 New！  
-GitHub - rfriends/rfriends_stream9  
-  
-### 3.5 arch linux New！  
-GitHub - rfriends/rfriends_arch  
+### 3.3 arch linux New！  
+[GitHub - rfriends/rfriends_arch  ](https://github.com/rfriends/rfriends_arch)
   
 ## ４．RaspiOS  
 ### 4.1 RaspberryPi（lighttpd+samba）  
@@ -50,20 +42,22 @@ Raspberry Pi | rfriendsでラジオ録音
 http://ceres.s501.xrea.com/wp_rfriends/index.php/install-rpi/  
   
 ### 4.2 Volumio  
+https://github.com/rfriends/rfriends_volumio
 ミュージックプレーヤーVolumio上にrfriendsをインストールする。  
 https://rfriends.hatenablog.com/entry/2024/08/25/194850  
   
 ### 4.3 MoOde  
+https://github.com/rfriends/rfriends_moode
 ミュージックプレーヤーMoOde上にrfriendsをインストールする。  
 https://rfriends.hatenablog.com/entry/2024/09/01/124701  
   
 ## ５．ChromeOS  
-### 5.1 ChromeOS Linux 開発環境（lighttpd+samba）Update！  
+### 5.1 ChromeOS Linux 開発環境（lighttpd+samba）  
 ChromeOSのLinux 開発環境でrfriends3を動かす。(仮)  
 https://rfriends.hatenablog.com/entry/2024/03/27/040203  
   
 ## ６．androidOS  
-### 6.1 Termux (Lighttpd+webdav) Update！☆おすすめ☆  
+### 6.1 Termux (Lighttpd+webdav)   
 余ったandroidスマホでラジオ録音サーバを作ろう (13版)  
 https://rfriends.hatenablog.com/entry/2023/07/18/210107  
   
@@ -86,4 +80,4 @@ https://rfriends.hatenablog.com/entry/2023/07/29/231535
   
 ## ９．rfriends3スクリーンショット  
   
-Welcome to the rfriends wiki!
+
