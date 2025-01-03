@@ -33,7 +33,7 @@ https://rfriends.hatenablog.com/entry/2024/02/23/173528
 ### 3.2 CentOS Stream 9   
 [GitHub - rfriends/rfriends_stream9 ](https://github.com/rfriends/rfriends_stream9) 
   
-### 3.3 arch linux New！  
+### 3.3 arch linux  
 [GitHub - rfriends/rfriends_arch  ](https://github.com/rfriends/rfriends_arch)
   
 ## ４．RaspiOS  
