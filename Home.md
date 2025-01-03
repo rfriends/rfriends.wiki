@@ -16,7 +16,7 @@ rfriendsは以下の機種に対応しています。インストール方法は
 rfriends3のインストール手順 (Windows編)  
 https://rfriends.hatenablog.com/entry/2023/06/13/030148  
   
-### 1.2 Windows WSL+Ubuntu New！  
+### 1.2 Windows WSL+Ubuntu  
 WSL+Ubuntu+rfriendsでラジオ番組を録音しよう  
 https://rfriends.hatenablog.com/entry/2024/11/16/035139  
   
