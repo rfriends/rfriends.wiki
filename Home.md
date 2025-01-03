@@ -42,12 +42,12 @@ Raspberry Pi | rfriendsでラジオ録音
 http://ceres.s501.xrea.com/wp_rfriends/index.php/install-rpi/  
   
 ### 4.2 Volumio  
-https://github.com/rfriends/rfriends_volumio
+https://github.com/rfriends/rfriends_volumio  
 ミュージックプレーヤーVolumio上にrfriendsをインストールする。  
 https://rfriends.hatenablog.com/entry/2024/08/25/194850  
   
 ### 4.3 MoOde  
-https://github.com/rfriends/rfriends_moode
+https://github.com/rfriends/rfriends_moode  
 ミュージックプレーヤーMoOde上にrfriendsをインストールする。  
 https://rfriends.hatenablog.com/entry/2024/09/01/124701  
   
