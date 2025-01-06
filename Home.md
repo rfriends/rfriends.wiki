@@ -14,19 +14,19 @@ rfriendsは以下の機種に対応しています。インストール方法は
 ## １．Windows  
 ### 1.1 Windows  
 rfriends3のインストール手順 (Windows編)  
-https://github.com/rfriends/rfriends/rfriends_windows  
+https://github.com/rfriends/rfriends_windows  
   
 https://rfriends.hatenablog.com/entry/2023/06/13/030148  
   
 ### 1.2 Windows WSL+Ubuntu  
-https://github.com/rfriends/rfriends/rfriends_wsl  
+https://github.com/rfriends/rfriends_wsl  
   
 WSL+Ubuntu+rfriendsでラジオ番組を録音しよう  
 https://rfriends.hatenablog.com/entry/2024/11/16/035139  
   
 ## ２．macOS  
 ### 2.1 macOS  
-https://github.com/rfriends/rfriends/rfriends_osx  
+https://github.com/rfriends/rfriends_osx  
   
 rfriends3のインストール手順 （macOS編）  
 https://rfriends.hatenablog.com/entry/2023/07/12/075527  
@@ -39,7 +39,7 @@ rfriends3のインストール手順 (Ubuntu/debian+lighttpd+samba編)
 https://rfriends.hatenablog.com/entry/2024/02/23/173528  
   
 ### 3.2 CentOS Stream 9   
-https://github.com/rfriends/rfriends/rfriends_stream9  
+https://github.com/rfriends/rfriends_stream9  
   
 [GitHub - rfriends/rfriends_stream9 ](https://github.com/rfriends/rfriends_stream9) 
   
