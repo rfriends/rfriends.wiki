@@ -13,9 +13,8 @@ rfriendsは以下の機種に対応しています。インストール方法は
   
 ## １．Windows  
 ### 1.1 Windows  
-windows用インストールスクリプトです。  
-  
-インストール方法 https://github.com/rfriends/rfriends_windows/wiki  
+インストール方法  
+https://github.com/rfriends/rfriends_windows/wiki  
   
 ### 1.2 Windows WSL+Ubuntu  
 https://github.com/rfriends/rfriends_wsl  
@@ -40,11 +39,9 @@ https://rfriends.hatenablog.com/entry/2024/02/23/173528
 ### 3.2 CentOS Stream 9   
 https://github.com/rfriends/rfriends_stream9  
   
-[GitHub - rfriends/rfriends_stream9 ](https://github.com/rfriends/rfriends_stream9) 
-  
 ### 3.3 arch linux  
-[GitHub - rfriends/rfriends_arch  ](https://github.com/rfriends/rfriends_arch)
-  
+https://github.com/rfriends/rfriends_arch  
+    
 ## ４．RaspiOS  
 ### 4.1 RaspberryPi（lighttpd+samba）  
 https://github.com/rfriends/rfriends_raspberrypi  
@@ -54,25 +51,34 @@ http://ceres.s501.xrea.com/wp_rfriends/index.php/install-rpi/
   
 ### 4.2 Volumio  
 https://github.com/rfriends/rfriends_volumio  
+  
 ミュージックプレーヤーVolumio上にrfriendsをインストールする。  
 https://rfriends.hatenablog.com/entry/2024/08/25/194850  
   
 ### 4.3 MoOde  
 https://github.com/rfriends/rfriends_moode  
+  
 ミュージックプレーヤーMoOde上にrfriendsをインストールする。  
 https://rfriends.hatenablog.com/entry/2024/09/01/124701  
   
 ## ５．ChromeOS  
 ### 5.1 ChromeOS Linux 開発環境（lighttpd+samba）  
+ubuntuのインストールで可能です。  
+https://github.com/rfriends/rfriends/rfriends_ubuntu   
+  
 ChromeOSのLinux 開発環境でrfriends3を動かす。(仮)  
 https://rfriends.hatenablog.com/entry/2024/03/27/040203  
   
 ## ６．androidOS  
 ### 6.1 Termux (Lighttpd+webdav)   
+https://github.com/rfriends/rfriends_termux  
+  
 余ったandroidスマホでラジオ録音サーバを作ろう (13版)  
 https://rfriends.hatenablog.com/entry/2023/07/18/210107  
   
 ### 6.2 UserLAnd（lighttpd）  
+https://github.com/rfriends/rfriends_userland  
+  
 rfriends3のインストール手順 (UserLAnd編)  
 https://rfriends.hatenablog.com/entry/2023/07/14/195410  
   
@@ -81,10 +87,14 @@ https://rfriends.hatenablog.com/entry/2023/07/14/195410
   
 ## ８．コンテナ  
 ### 8.1 LXD/LXC  
+https://github.com/rfriends/rfriends_lxc  
+  
 rfriends3のインストール手順（LXD/LXC編）  
 https://rfriends.hatenablog.com/entry/2023/07/19/222350  
   
 ### 8.2 Docker  
+https://github.com/rfriends/rfriends_docker  
+  
 dockerで「rfriendsでラジオ録音」rfriends3 版  
 https://rfriends.hatenablog.com/entry/2023/07/29/231535  
 また、Docker環境は終了するとデータも消えてしまうのでご注意ください。  
