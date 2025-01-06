@@ -48,6 +48,8 @@ https://github.com/rfriends/rfriends_stream9
   
 ## ４．RaspiOS  
 ### 4.1 RaspberryPi（lighttpd+samba）  
+https://github.com/rfriends/rfriends_raspberrypi  
+  
 Raspberry Pi | rfriendsでラジオ録音  
 http://ceres.s501.xrea.com/wp_rfriends/index.php/install-rpi/  
   
