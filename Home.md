@@ -24,7 +24,7 @@ https://rfriends.hatenablog.com/entry/2024/11/16/035139
   
 ## ２．macOS  
 ### 2.1 macOS  
-https://github.com/rfriends/rfriends_osx  
+https://github.com/rfriends/rfriends_macos  
   
 rfriends3のインストール手順 （macOS編）  
 https://rfriends.hatenablog.com/entry/2023/07/12/075527  
