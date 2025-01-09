@@ -16,7 +16,7 @@ rfriendsは以下の機種に対応しています。インストール方法は
 ## １．Windows  
 ### 1.1 Windows  
 インストール方法  
-https://github.com/rfriends/rfriends_windows/wiki  
+https://github.com/rfriends/rfriends_windows  
   
 ### 1.2 Windows WSL+Ubuntu  
 https://github.com/rfriends/rfriends_wsl  
