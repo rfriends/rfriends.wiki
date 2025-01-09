@@ -92,13 +92,13 @@ https://rfriends.hatenablog.com/entry/2023/07/14/195410
 https://github.com/rfriends/rfriends_lxc  
   
 rfriends3のインストール手順（LXD/LXC編）  
-https://rfriends.hatenablog.com/entry/2023/07/19/222350  
+https://github.com/rfriends/rfriends_lxc/wiki  
   
 ### 8.2 Docker  
 https://github.com/rfriends/rfriends_docker  
   
 dockerで「rfriendsでラジオ録音」rfriends3 版  
-https://rfriends.hatenablog.com/entry/2023/07/29/231535  
+https://github.com/rfriends/rfriends_docker/wiki  
 また、Docker環境は終了するとデータも消えてしまうのでご注意ください。  
   
 ## ９．rfriends3スクリーンショット  
