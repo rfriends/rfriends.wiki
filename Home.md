@@ -65,7 +65,7 @@ https://rfriends.hatenablog.com/entry/2024/09/01/124701
   
 ## ５．ChromeOS  
 ### 5.1 ChromeOS Linux 開発環境（lighttpd+samba）  
-ubuntuのインストールで可能です。  
+ubuntuのインストール手順で可能です。  
 https://github.com/rfriends/rfriends/rfriends_ubuntu   
   
 ChromeOSのLinux 開発環境でrfriends3を動かす。(仮)  
