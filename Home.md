@@ -31,10 +31,10 @@ https://github.com/rfriends/rfriends_macos/wiki
   
 ## ３．Linux  
 ### 3.1 Ubuntu/debian（lighttpd+samba）  
-https://github.com/rfriends/rfriends/rfriends_ubuntu  
+https://github.com/rfriends/rfriends_ubuntu  
   
 rfriends3のインストール手順 (Ubuntu/debian+lighttpd+samba編)  
-https://github.com/rfriends/rfriends/rfriends_ubuntu/wiki  
+https://github.com/rfriends/rfriends_ubuntu/wiki  
   
 ### 3.2 CentOS Stream 9   
 https://github.com/rfriends/rfriends_stream9  
