@@ -88,7 +88,7 @@ https://github.com/rfriends/rfriends_termux/wiki
 https://github.com/rfriends/rfriends_userland  
   
 rfriends3のインストール手順 (UserLAnd編)  
-https://rfriends.hatenablog.com/entry/2023/07/14/195410  
+https://github.com/rfriends/rfriends_userland/wiki   
   
 ## ７．iOS  
 なし  
