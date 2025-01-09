@@ -72,7 +72,7 @@ https://github.com/rfriends/rfriends_moode/wiki
   
 ## ５．ChromeOS  
 ### 5.1 ChromeOS Linux 開発環境（lighttpd+samba）  
-https://github.com/rfriends/rfriends/rfriends_chromeos  
+https://github.com/rfriends/rfriends_chromeos  
   
 ChromeOSのLinux 開発環境でrfriends3を動かす。  
 https://github.com/rfriends/rfriends_chromeos/wiki
