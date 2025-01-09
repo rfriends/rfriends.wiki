@@ -27,14 +27,14 @@ https://rfriends.hatenablog.com/entry/2024/11/16/035139
 https://github.com/rfriends/rfriends_macos  
   
 rfriends3のインストール手順 （macOS編）  
-https://rfriends.hatenablog.com/entry/2023/07/12/075527  
+https://github.com/rfriends/rfriends_macos/wiki
   
 ## ３．Linux  
 ### 3.1 Ubuntu/debian（lighttpd+samba）  
 https://github.com/rfriends/rfriends/rfriends_ubuntu  
   
 rfriends3のインストール手順 (Ubuntu/debian+lighttpd+samba編)  
-https://rfriends.hatenablog.com/entry/2024/02/23/173528  
+https://github.com/rfriends/rfriends/rfriends_ubuntu/wiki  
   
 ### 3.2 CentOS Stream 9   
 https://github.com/rfriends/rfriends_stream9  
@@ -74,7 +74,7 @@ https://rfriends.hatenablog.com/entry/2024/03/27/040203
 https://github.com/rfriends/rfriends_termux  
   
 余ったandroidスマホでラジオ録音サーバを作ろう (13版)  
-https://rfriends.hatenablog.com/entry/2023/07/18/210107  
+https://github.com/rfriends/rfriends_termux/wiki   
   
 ### 6.2 UserLAnd（lighttpd）  
 https://github.com/rfriends/rfriends_userland  
