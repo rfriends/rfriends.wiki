@@ -72,11 +72,10 @@ https://github.com/rfriends/rfriends_moode/wiki
   
 ## ５．ChromeOS  
 ### 5.1 ChromeOS Linux 開発環境（lighttpd+samba）  
-ubuntuのインストール手順で可能です。  
-https://github.com/rfriends/rfriends/rfriends_ubuntu   
+https://github.com/rfriends/rfriends/rfriends_chromeos  
   
-ChromeOSのLinux 開発環境でrfriends3を動かす。(仮)  
-https://rfriends.hatenablog.com/entry/2024/03/27/040203  
+ChromeOSのLinux 開発環境でrfriends3を動かす。  
+https://github.com/rfriends/rfriends_chromeos/wiki
   
 ## ６．androidOS  
 ### 6.1 Termux (Lighttpd+webdav)   
