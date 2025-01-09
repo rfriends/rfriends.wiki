@@ -1,9 +1,7 @@
 rfriendsはラジコやらじるらじるを録音するソフトです。タイムフリー、エリアフリー、聞き逃し、ゴガク、ポッドキャストにも対応。  
 ![20240806170114](https://github.com/user-attachments/assets/9083c707-ef89-446e-a7b1-ca5765014a07)
   
-rfriends3は操作がWEBサーバ経由で出来、とても簡単になっています。  
-操作する端末はPC,MAC,スマホ等WEBブラウザ(chrome,edge,firefox,safari等)が動作するものであればなんでも可能です。  
-また、rfriends2と同様に、従来のsshによるcuiアクセスも可能です。  
+rfriendsは操作がWEBサーバ経由で出来、とても簡単になっています。操作する端末はPC,MAC,スマホ等WEBブラウザ(chrome,edge,firefox,safari等)が動作するものであればなんでも可能です。また、従来のsshによるcuiアクセスも可能です。  
   
 rfriends3の詳細な使い方は、以下のマニュアルを参照してください。  
 https://github.com/rfriends/rfriends3/wiki  
