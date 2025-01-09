@@ -51,11 +51,12 @@ https://github.com/rfriends/rfriends_arch
 ### 4.1 RaspberryPi（lighttpd+samba）  
 https://github.com/rfriends/rfriends_raspberrypi  
   
+rfriends3のインストール手順  
 Raspberry Pi | rfriendsでラジオ録音（OSイメージ編）  
-http://ceres.s501.xrea.com/wp_rfriends/index.php/install-rpi/  
+https://github.com/rfriends/rfriends_raspberrypi/wiki/osiamge  
   
 Raspberry Pi | rfriendsでラジオ録音（スクリプト編）  
-https://github.com/rfriends/rfriends_raspberrypi/wiki   
+https://github.com/rfriends/rfriends_raspberrypi/wiki/script   
   
 ### 4.2 Volumio  
 https://github.com/rfriends/rfriends_volumio  
