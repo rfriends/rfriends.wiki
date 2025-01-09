@@ -55,13 +55,13 @@ http://ceres.s501.xrea.com/wp_rfriends/index.php/install-rpi/
 https://github.com/rfriends/rfriends_volumio  
   
 ミュージックプレーヤーVolumio上にrfriendsをインストールする。  
-https://rfriends.hatenablog.com/entry/2024/08/25/194850  
+https://github.com/rfriends/rfriends_volumio/wiki  
   
 ### 4.3 MoOde  
 https://github.com/rfriends/rfriends_moode  
   
 ミュージックプレーヤーMoOde上にrfriendsをインストールする。  
-https://rfriends.hatenablog.com/entry/2024/09/01/124701  
+https://github.com/rfriends/rfriends_moode/wiki    
   
 ## ５．ChromeOS  
 ### 5.1 ChromeOS Linux 開発環境（lighttpd+samba）  
