@@ -3,7 +3,7 @@
 rfriendsはラジコやらじるらじるを録音するソフトです。タイムフリー、エリアフリー、聞き逃し、ゴガク、ポッドキャストにも対応。  
 ![20240806170114](https://github.com/user-attachments/assets/9083c707-ef89-446e-a7b1-ca5765014a07)
   
-rfriendsは操作がWEBサーバ経由で出来、とても簡単になっています。操作する端末はPC,MAC,スマホ等WEBブラウザ(chrome,edge,firefox,safari等)が動作するものであればなんでも可能です。また、従来のsshによるcuiアクセスも可能です。  
+rfriendsは操作がWEBサーバ（Lighttpd）経由で出来、とても簡単になっています。操作する端末はPC,MAC,スマホ等WEBブラウザ(chrome,edge,firefox,safari等)が動作するものであればなんでも可能です。また、従来のsshによるcuiアクセスも可能です。  
   
 rfriends3の詳細な使い方は、以下のマニュアルを参照してください。  
 https://github.com/rfriends/rfriends3/wiki  
@@ -25,7 +25,7 @@ https://github.com/rfriends/rfriends_wsl
 https://github.com/rfriends/rfriends_macos  
   
 ## ３．Linux  
-### 3.1 Ubuntu/debian（lighttpd+samba）  
+### 3.1 Ubuntu/debian  
 https://github.com/rfriends/rfriends_ubuntu   
   
 ### 3.2 CentOS Stream 9   
@@ -35,7 +35,7 @@ https://github.com/rfriends/rfriends_stream9
 https://github.com/rfriends/rfriends_arch  
     
 ## ４．RaspiOS  
-### 4.1 RaspberryPi（lighttpd+samba）  
+### 4.1 RaspberryPi  
 https://github.com/rfriends/rfriends_raspberrypi   
   
 ### 4.2 Volumio  
@@ -45,14 +45,14 @@ https://github.com/rfriends/rfriends_volumio
 https://github.com/rfriends/rfriends_moode   
   
 ## ５．ChromeOS  
-### 5.1 ChromeOS Linux 開発環境（lighttpd+samba）  
+### 5.1 ChromeOS Linux 開発環境  
 https://github.com/rfriends/rfriends_chromeos  
   
 ## ６．androidOS  
-### 6.1 Termux (Lighttpd+webdav)   
+### 6.1 Termux  
 https://github.com/rfriends/rfriends_termux  
   
-### 6.2 UserLAnd（lighttpd）  
+### 6.2 UserLAnd  
 https://github.com/rfriends/rfriends_userland  
   
 ## ７．iOS  
