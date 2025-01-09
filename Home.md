@@ -29,7 +29,10 @@ https://github.com/rfriends/rfriends_wsl/wiki
 https://github.com/rfriends/rfriends_macos  
   
 rfriends3のインストール手順 （macOS編）  
-https://github.com/rfriends/rfriends_macos/wiki
+・OSイメージ編  
+https://github.com/rfriends/rfriends_raspberrypi/wiki/osimage  
+・スクリプト編  
+https://github.com/rfriends/rfriends_raspberrypi/wiki/script  
   
 ## ３．Linux  
 ### 3.1 Ubuntu/debian（lighttpd+samba）  
