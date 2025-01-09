@@ -22,7 +22,7 @@ https://github.com/rfriends/rfriends_windows/wiki
 https://github.com/rfriends/rfriends_wsl  
   
 WSL+Ubuntu+rfriendsでラジオ番組を録音しよう  
-https://rfriends.hatenablog.com/entry/2024/11/16/035139  
+https://github.com/rfriends/rfriends_wsl/wiki
   
 ## ２．macOS  
 ### 2.1 macOS  
