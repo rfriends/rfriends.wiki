@@ -101,4 +101,7 @@ https://rfriends.hatenablog.com/entry/2023/07/29/231535
   
 ## ９．rfriends3スクリーンショット  
   
+![20240224025829](https://github.com/user-attachments/assets/82b0bdd1-a834-488d-a00f-3daa18e6690f)
+  
+  
 
