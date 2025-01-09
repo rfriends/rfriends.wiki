@@ -21,25 +21,13 @@ https://github.com/rfriends/rfriends_windows/wiki
 ### 1.2 Windows WSL+Ubuntu  
 https://github.com/rfriends/rfriends_wsl  
   
-WSL+Ubuntu+rfriendsでラジオ番組を録音しよう  
-https://github.com/rfriends/rfriends_wsl/wiki
-  
 ## ２．macOS  
 ### 2.1 macOS  
 https://github.com/rfriends/rfriends_macos  
   
-rfriends3のインストール手順 （macOS編）  
-・OSイメージ編  
-https://github.com/rfriends/rfriends_raspberrypi/wiki/osimage  
-・スクリプト編  
-https://github.com/rfriends/rfriends_raspberrypi/wiki/script  
-  
 ## ３．Linux  
 ### 3.1 Ubuntu/debian（lighttpd+samba）  
-https://github.com/rfriends/rfriends_ubuntu  
-  
-rfriends3のインストール手順 (Ubuntu/debian+lighttpd+samba編)  
-https://github.com/rfriends/rfriends_ubuntu/wiki  
+https://github.com/rfriends/rfriends_ubuntu   
   
 ### 3.2 CentOS Stream 9   
 https://github.com/rfriends/rfriends_stream9  
@@ -49,46 +37,24 @@ https://github.com/rfriends/rfriends_arch
     
 ## ４．RaspiOS  
 ### 4.1 RaspberryPi（lighttpd+samba）  
-https://github.com/rfriends/rfriends_raspberrypi  
-  
-rfriends3のインストール手順  
-Raspberry Pi | rfriendsでラジオ録音（OSイメージ編）  
-https://github.com/rfriends/rfriends_raspberrypi/wiki/osiamge  
-  
-Raspberry Pi | rfriendsでラジオ録音（スクリプト編）  
-https://github.com/rfriends/rfriends_raspberrypi/wiki/script   
+https://github.com/rfriends/rfriends_raspberrypi   
   
 ### 4.2 Volumio  
 https://github.com/rfriends/rfriends_volumio  
   
-ミュージックプレーヤーVolumio上にrfriendsをインストールする。  
-https://github.com/rfriends/rfriends_volumio/wiki  
-  
 ### 4.3 MoOde  
-https://github.com/rfriends/rfriends_moode  
-  
-ミュージックプレーヤーMoOde上にrfriendsをインストールする。  
-https://github.com/rfriends/rfriends_moode/wiki    
+https://github.com/rfriends/rfriends_moode   
   
 ## ５．ChromeOS  
 ### 5.1 ChromeOS Linux 開発環境（lighttpd+samba）  
 https://github.com/rfriends/rfriends_chromeos  
   
-ChromeOSのLinux 開発環境でrfriends3を動かす。  
-https://github.com/rfriends/rfriends_chromeos/wiki
-  
 ## ６．androidOS  
 ### 6.1 Termux (Lighttpd+webdav)   
 https://github.com/rfriends/rfriends_termux  
   
-余ったandroidスマホでラジオ録音サーバを作ろう (13版)  
-https://github.com/rfriends/rfriends_termux/wiki   
-  
 ### 6.2 UserLAnd（lighttpd）  
 https://github.com/rfriends/rfriends_userland  
-  
-rfriends3のインストール手順 (UserLAnd編)  
-https://github.com/rfriends/rfriends_userland/wiki   
   
 ## ７．iOS  
 なし  
@@ -97,15 +63,9 @@ https://github.com/rfriends/rfriends_userland/wiki
 ### 8.1 LXD/LXC  
 https://github.com/rfriends/rfriends_lxc  
   
-rfriends3のインストール手順（LXD/LXC編）  
-https://github.com/rfriends/rfriends_lxc/wiki  
-  
 ### 8.2 Docker  
 https://github.com/rfriends/rfriends_docker  
-  
-dockerで「rfriendsでラジオ録音」rfriends3 版  
-https://github.com/rfriends/rfriends_docker/wiki  
-また、Docker環境は終了するとデータも消えてしまうのでご注意ください。  
+   
   
 ## ９．rfriends3スクリーンショット  
   
