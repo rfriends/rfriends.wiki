@@ -11,7 +11,7 @@ OS(詳細)部分をクリックすればインストール方法にジャンプ�
 > Lighttpdが非サポートの場合はビルトインサーバになります。
   
 | |OS        |OS(詳細) | Lighttpd|samba| 説明  |
-|:--:|:------   | :------- |:--:|:--:| :--- |
+|:--:|:------   | :------------------------- |:--:|:--:| :--- |
 | 1.| Windows   |・[Windows](https://github.com/rfriends/rfriends_windows)<br>・[Windows WSL+Ubuntu](https://github.com/rfriends/rfriends_wsl)||〇| |
 | 2.| macOS     |・[macOS](https://github.com/rfriends/rfriends_macos)|〇|〇| sambaはＯＳ標準|                                
 | 3.| Linux     |・[Ubuntu/debian](https://github.com/rfriends/rfriends_ubuntu)<br>・[CentOS Stream 9](https://github.com/rfriends/rfriends_stream9)<br>・[arch linux](https://github.com/rfriends/rfriends_arch)  |〇|〇| |
