@@ -12,7 +12,7 @@ OS(詳細)部分をクリックすればインストール方法にジャンプ�
   
 | |OS        |OS(詳細) | Lighttpd|samba| 説明  |
 |:--:|:------   | :-------------------------------------- |:--:|:--:| :--- |
-| 1.| Windows   |・[Windows](https://github.com/rfriends/rfriends_windows)<br>・[WSL+Ubuntu](https://github.com/rfriends/rfriends_wsl)||〇| |
+| 1.| Windows   |・[Windows]([win1])<br>・[WSL+Ubuntu](https://github.com/rfriends/rfriends_wsl)||〇| |
 | 2.| macOS     |・[macOS](https://github.com/rfriends/rfriends_macos)|〇|〇| sambaはＯＳ標準|                                
 | 3.| Linux     |・[Ubuntu/debian](https://github.com/rfriends/rfriends_ubuntu)<br>・[Stream 9](https://github.com/rfriends/rfriends_stream9)<br>・[arch](https://github.com/rfriends/rfriends_arch)  |〇|〇| |
 | 4.| RaspiOS   |・[RaspberryPi](https://github.com/rfriends/rfriends_raspberrypi)<br>・[Volumio](https://github.com/rfriends/rfriends_volumio)<br>・[MoOde Player](https://github.com/rfriends/rfriends_moode)|〇|〇| |
@@ -26,5 +26,8 @@ OS(詳細)部分をクリックすればインストール方法にジャンプ�
   
 ![20240224025829](https://github.com/user-attachments/assets/82b0bdd1-a834-488d-a00f-3daa18e6690f)
   
+[win1]:https://github.com/rfriends/rfriends_windows
+[win2]:https://github.com/rfriends/rfriends_wsl
+
   
 
