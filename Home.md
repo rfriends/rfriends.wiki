@@ -9,15 +9,15 @@ https://github.com/rfriends/rfriends3/wiki
 詳細部分をクリックすればインストール方法にジャンプできます。  　
   
 | OS | 詳細     | sss                               |
-| :------: | :---: | :--- |
-| Windows | Description1-1<br>Description1-2<br>Description1-3 | Description1-1<br>Description1-2<br>Description1-3 |
-| macOS     | Description2                                       ||
-| Linux     | Description2                                       ||
-| RaspiOS   | Description2                                       ||
-| ChromeOS  | Description2                                       ||
-| androidOS | Description2                                       ||
-| iOS       | Description2                                       ||
-| コンテナ   | Description2                                       ||
+| :------   | :--- | :--- |
+| 1.Windows   |  [Windows](https://github.com/rfriends/rfriends_windows)<br>[Windows WSL+Ubuntu](https://github.com/rfriends/rfriends_wsl)| Description1-1<br>Description1-2 |
+| 2.macOS     | [macOS](https://github.com/rfriends/rfriends_macos)||                                
+| 3.Linux     | [Ubuntu/debian](https://github.com/rfriends/rfriends_ubuntu)<br>[CentOS Stream 9](https://github.com/rfriends/rfriends_stream9)<br>[arch linux](https://github.com/rfriends/rfriends_arch)  ||
+| 4.RaspiOS   | Description2                                       ||
+| 5.ChromeOS  | Description2                                       ||
+| 6.androidOS | Description2                                       ||
+| 7.iOS       | Description2                                       ||
+| 8.コンテナ   | Description2                                       ||
   
 ## １．Windows  
 ### 1.1 [Windows](https://github.com/rfriends/rfriends_windows)  
