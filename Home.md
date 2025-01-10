@@ -6,68 +6,56 @@ https://github.com/rfriends/rfriends3/wiki
 初版：2023/07/12  
 改版：2025/01/04  
   
+詳細部分をクリックすればインストール方法にジャンプできます。  　
+  
 | OS | 詳細     | sss                               |
 | :------: | :---: | :--- |
-| Content1 | Description1-1<br>Description1-2<br>Description1-3 | Description1-1<br>Description1-2<br>Description1-3 |
-| Content2 | Description2                                       ||
-| Content3 | Description2                                       ||
-| Content4 | Description2                                       ||
-| Content5 | Description2                                       ||
-| Content6 | Description2                                       ||
-| Content7 | Description2                                       ||
-| Content8 | Description2                                       ||
+| Windows | Description1-1<br>Description1-2<br>Description1-3 | Description1-1<br>Description1-2<br>Description1-3 |
+| macOS     | Description2                                       ||
+| Linux     | Description2                                       ||
+| RaspiOS   | Description2                                       ||
+| ChromeOS  | Description2                                       ||
+| androidOS | Description2                                       ||
+| iOS       | Description2                                       ||
+| コンテナ   | Description2                                       ||
   
 ## １．Windows  
-### 1.1 Windows  
-https://github.com/rfriends/rfriends_windows  
+### 1.1 [Windows](https://github.com/rfriends/rfriends_windows)  
   
-### 1.2 Windows WSL+Ubuntu  
-https://github.com/rfriends/rfriends_wsl  
+### 1.2 [Windows WSL+Ubuntu](https://github.com/rfriends/rfriends_wsl)  
   
 ## ２．macOS  
-### 2.1 macOS  
-https://github.com/rfriends/rfriends_macos  
+### 2.1 [macOS](https://github.com/rfriends/rfriends_macos)  
   
 ## ３．Linux  
-### 3.1 Ubuntu/debian  
-https://github.com/rfriends/rfriends_ubuntu   
+### 3.1 [Ubuntu/debian](https://github.com/rfriends/rfriends_ubuntu)   
   
-### 3.2 CentOS Stream 9   
-https://github.com/rfriends/rfriends_stream9  
+### 3.2 [CentOS Stream 9](https://github.com/rfriends/rfriends_stream9)  
   
-### 3.3 arch linux  
-https://github.com/rfriends/rfriends_arch  
+### 3.3 [arch linux](https://github.com/rfriends/rfriends_arch)  
     
 ## ４．RaspiOS  
-### 4.1 RaspberryPi  
-https://github.com/rfriends/rfriends_raspberrypi   
+### 4.1 [RaspberryPi](https://github.com/rfriends/rfriends_raspberrypi)   
   
-### 4.2 Volumio  
-https://github.com/rfriends/rfriends_volumio  
+### 4.2 [Volumio](https://github.com/rfriends/rfriends_volumio)  
   
-### 4.3 MoOde  
-https://github.com/rfriends/rfriends_moode   
+### 4.3 [MoOde](https://github.com/rfriends/rfriends_moode)   
   
 ## ５．ChromeOS  
-### 5.1 ChromeOS Linux 開発環境  
-https://github.com/rfriends/rfriends_chromeos  
+### 5.1 [ChromeOS Linux 開発環境](https://github.com/rfriends/rfriends_chromeos)  
   
 ## ６．androidOS  
-### 6.1 Termux  
-https://github.com/rfriends/rfriends_termux  
+### 6.1 [Termux](https://github.com/rfriends/rfriends_termux)  
   
-### 6.2 UserLAnd  
-https://github.com/rfriends/rfriends_userland  
+### 6.2 [UserLAnd](https://github.com/rfriends/rfriends_userland)  
   
 ## ７．iOS  
 なし  
   
 ## ８．コンテナ  
-### 8.1 LXD/LXC  
-https://github.com/rfriends/rfriends_lxc  
+### 8.1 [LXD/LXC](https://github.com/rfriends/rfriends_lxc)  
   
-### 8.2 Docker  
-https://github.com/rfriends/rfriends_docker  
+### 8.2 [Docker](https://github.com/rfriends/rfriends_docker)  
    
   
 ## ９．rfriends3スクリーンショット  
