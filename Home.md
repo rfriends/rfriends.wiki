@@ -8,16 +8,16 @@ https://github.com/rfriends/rfriends3/wiki
   
 OS(詳細)部分をクリックすればインストール方法にジャンプできます。  　
   
-| OS        | Lighttpd|samba|OS(詳細) | 説明  |
-| :------   |:--:|:--:| :------- | :--- |
-| 1. Windows   ||〇| [Windows](https://github.com/rfriends/rfriends_windows)<br>[Windows WSL+Ubuntu](https://github.com/rfriends/rfriends_wsl)||
-| 2. macOS     |〇|〇| [macOS](https://github.com/rfriends/rfriends_macos)|sambaはＯＳ標準|                                
-| 3. Linux     |〇|〇| [Ubuntu/debian](https://github.com/rfriends/rfriends_ubuntu)<br>[CentOS Stream 9](https://github.com/rfriends/rfriends_stream9)<br>[arch linux](https://github.com/rfriends/rfriends_arch)  ||
-| 4. RaspiOS   |〇|〇| [RaspberryPi](https://github.com/rfriends/rfriends_raspberrypi)<br>[Volumio](https://github.com/rfriends/rfriends_volumio)<br>[MoOde Player](https://github.com/rfriends/rfriends_moode)||
-| 5. ChromeOS  |〇|△| [ChromeOS Linux 開発環境](https://github.com/rfriends/rfriends_chromeos)||
-| 6. androidOS |〇|| [Termux](https://github.com/rfriends/rfriends_termux)<br>[UserLAnd](https://github.com/rfriends/rfriends_userland)||
-| 7. iOS       ||| なし                                       ||
-| 8. コンテナ   ||| [LXD/LXC](https://github.com/rfriends/rfriends_lxc)<br>[Docker](https://github.com/rfriends/rfriends_docker)||
+| |OS        | Lighttpd|samba|OS(詳細) | 説明  |
+|:--:|:------   |:--:|:--:| :------- | :--- |
+| 1.| Windows   ||〇| [Windows](https://github.com/rfriends/rfriends_windows)<br>[Windows WSL+Ubuntu](https://github.com/rfriends/rfriends_wsl)||
+| 2.| macOS     |〇|〇| [macOS](https://github.com/rfriends/rfriends_macos)|sambaはＯＳ標準|                                
+| 3.| Linux     |〇|〇| [Ubuntu/debian](https://github.com/rfriends/rfriends_ubuntu)<br>[CentOS Stream 9](https://github.com/rfriends/rfriends_stream9)<br>[arch linux](https://github.com/rfriends/rfriends_arch)  ||
+| 4.| RaspiOS   |〇|〇| [RaspberryPi](https://github.com/rfriends/rfriends_raspberrypi)<br>[Volumio](https://github.com/rfriends/rfriends_volumio)<br>[MoOde Player](https://github.com/rfriends/rfriends_moode)||
+| 5.| ChromeOS  |〇|△| [ChromeOS Linux 開発環境](https://github.com/rfriends/rfriends_chromeos)||
+| 6.| androidOS |〇|| [Termux](https://github.com/rfriends/rfriends_termux)<br>[UserLAnd](https://github.com/rfriends/rfriends_userland)||
+| 7.| iOS       ||| なし                                       ||
+| 8.| コンテナ   ||| [LXD/LXC](https://github.com/rfriends/rfriends_lxc)<br>[Docker](https://github.com/rfriends/rfriends_docker)||
   
   
 ## rfriends3スクリーンショット  
