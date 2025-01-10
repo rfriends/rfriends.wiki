@@ -13,11 +13,12 @@ https://github.com/rfriends/rfriends3/wiki
 | 1.Windows   |  [Windows](https://github.com/rfriends/rfriends_windows)<br>[Windows WSL+Ubuntu](https://github.com/rfriends/rfriends_wsl)| Description1-1<br>Description1-2 |
 | 2.macOS     | [macOS](https://github.com/rfriends/rfriends_macos)||                                
 | 3.Linux     | [Ubuntu/debian](https://github.com/rfriends/rfriends_ubuntu)<br>[CentOS Stream 9](https://github.com/rfriends/rfriends_stream9)<br>[arch linux](https://github.com/rfriends/rfriends_arch)  ||
-| 4.RaspiOS   | Description2                                       ||
-| 5.ChromeOS  | Description2                                       ||
-| 6.androidOS | Description2                                       ||
-| 7.iOS       | Description2                                       ||
-| 8.コンテナ   | Description2                                       ||
+| 4.RaspiOS   | [RaspberryPi](https://github.com/rfriends/rfriends_raspberrypi)<br>[Volumio](https://github.com/rfriends/rfriends_volumio)<br>[MoOde](https://github.com/rfriends/rfriends_moode)||
+| 5.ChromeOS  | [ChromeOS Linux 開発環境](https://github.com/rfriends/rfriends_chromeos)||
+| 6.androidOS | [Termux](https://github.com/rfriends/rfriends_termux)<br>[UserLAnd](https://github.com/rfriends/rfriends_userland)||
+| 7.iOS       | なし                                       ||
+| 8.コンテナ   | [LXD/LXC](https://github.com/rfriends/rfriends_lxc)<br>
+[Docker](https://github.com/rfriends/rfriends_docker)||
   
 ## １．Windows  
 ### 1.1 [Windows](https://github.com/rfriends/rfriends_windows)  
