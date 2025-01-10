@@ -7,6 +7,8 @@ https://github.com/rfriends/rfriends3/wiki
 改版：2025/01/04  
   
 OS(詳細)部分をクリックすればインストール方法にジャンプできます。  　
+> [!NOTE]
+> Lighttpdが非サポートの場合はビルトインサーバになります。
   
 | |OS        | Lighttpd|samba|OS(詳細) | 説明  |
 |:--:|:------   |:--:|:--:| :------- | :--- |
