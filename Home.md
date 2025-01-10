@@ -12,14 +12,14 @@ OS(詳細)部分をクリックすればインストール方法にジャンプ�
   
 | |OS        |OS(詳細) | Lighttpd|samba| 説明  |
 |:--:|:------   | :------- |:--:|:--:| :--- |
-| 1.| Windows   |[Windows](https://github.com/rfriends/rfriends_windows)<br>[Windows WSL+Ubuntu](https://github.com/rfriends/rfriends_wsl)||〇| |
-| 2.| macOS     |[macOS](https://github.com/rfriends/rfriends_macos)|〇|〇| sambaはＯＳ標準|                                
-| 3.| Linux     |[Ubuntu/debian](https://github.com/rfriends/rfriends_ubuntu)<br>[CentOS Stream 9](https://github.com/rfriends/rfriends_stream9)<br>[arch linux](https://github.com/rfriends/rfriends_arch)  |〇|〇| |
-| 4.| RaspiOS   |[RaspberryPi](https://github.com/rfriends/rfriends_raspberrypi)<br>[Volumio](https://github.com/rfriends/rfriends_volumio)<br>[MoOde Player](https://github.com/rfriends/rfriends_moode)|〇|〇| |
-| 5.| ChromeOS  |[ChromeOS Linux 開発環境](https://github.com/rfriends/rfriends_chromeos)|〇|△||
-| 6.| androidOS |[Termux](https://github.com/rfriends/rfriends_termux)<br>[UserLAnd](https://github.com/rfriends/rfriends_userland)|〇|〇| |
+| 1.| Windows   |・[Windows](https://github.com/rfriends/rfriends_windows)<br>・[Windows WSL+Ubuntu](https://github.com/rfriends/rfriends_wsl)||〇| |
+| 2.| macOS     |・[macOS](https://github.com/rfriends/rfriends_macos)|〇|〇| sambaはＯＳ標準|                                
+| 3.| Linux     |・[Ubuntu/debian](https://github.com/rfriends/rfriends_ubuntu)<br>・[CentOS Stream 9](https://github.com/rfriends/rfriends_stream9)<br>・[arch linux](https://github.com/rfriends/rfriends_arch)  |〇|〇| |
+| 4.| RaspiOS   |・[RaspberryPi](https://github.com/rfriends/rfriends_raspberrypi)<br>・[Volumio](https://github.com/rfriends/rfriends_volumio)<br>・[MoOde Player](https://github.com/rfriends/rfriends_moode)|〇|〇| |
+| 5.| ChromeOS  |・[ChromeOS Linux 開発環境](https://github.com/rfriends/rfriends_chromeos)|〇|△||
+| 6.| androidOS |・[Termux](https://github.com/rfriends/rfriends_termux)<br>・[UserLAnd](https://github.com/rfriends/rfriends_userland)|〇|〇| |
 | 7.| iOS       |なし                                       ||| |
-| 8.| コンテナ   |[LXD/LXC](https://github.com/rfriends/rfriends_lxc)<br>[Docker](https://github.com/rfriends/rfriends_docker)||| |
+| 8.| コンテナ   |・[LXD/LXC](https://github.com/rfriends/rfriends_lxc)<br>・[Docker](https://github.com/rfriends/rfriends_docker)||| |
   
   
 ## rfriends3スクリーンショット  
