@@ -10,7 +10,7 @@ OS(詳細)部分をクリックすればインストール方法にジャンプ�
 > [!NOTE]
 > Lighttpdが非サポートの場合はビルトインサーバになります。
   
-|#  |OS        |OS(詳細)----------------- | Lighttpd|samba| 説明  |
+|#  |OS        |```OS　(　詳細　)```| Lighttpd|samba| 説明  |
 |:--:|:------   | :-------------------------------------- |:--:|:--:| :--- |
 | 1| Windows   |・[Windows][rfriends_windows]<br>・[WSL+Ubuntu][rfriends_wsl]||〇| |
 | 2| macOS     |・[macOS][rfriends_macos]|〇|〇| sambaはＯＳ標準|                                
