@@ -7,9 +7,9 @@ https://github.com/rfriends/rfriends3/wiki
 改版：2025/01/04  
   
 | OS | 詳細     | sss                               |
-| :------: | :---:| : ---------------------------------------------- |
-| Content1 | Description1-1<br>Description1-2<br>Description1-3 |
-| Content2 | Description2                                       |
+| :------: | :---: | :--- |
+| Content1 | Description1-1<br>Description1-2<br>Description1-3 ||
+| Content2 | Description2                                       ||
   
 ## １．Windows  
 ### 1.1 Windows  
