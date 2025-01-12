@@ -12,7 +12,7 @@ OS(詳細)部分をクリックすればインストール方法にジャンプ�
   
 |#  |OS        |OS(詳細)| Lighttpd|samba| 
 |:--:|:------   | :-------------------------------------- |:--:|:--:| 
-| 1| Windows   |[Windows][rfriends_windows]<br>[WSL+Ubuntu][rfriends_wsl]||〇| 
+| 1| Windows   |[Windows][rfriends_windows]<br>[WSL+Ubuntu][rfriends_wsl]|-<br>〇|〇<br>△| 
 | 2| macOS     |[macOS][rfriends_macos]|〇|〇|
 | 3| Linux     |[Ubuntu/debian][rfriends_ubuntu]<br>[Stream 9][rfriends_stream9]<br>[arch][rfriends_arch]|〇|〇| 
 | 4| RaspiOS   |[RaspberryPi][rfriends_raspberrypi]<br>[Volumio][rfriends_volumio]<br>[MoOde Player][rfriends_moode]|〇|〇| 
