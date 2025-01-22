@@ -20,7 +20,7 @@ OS(詳細)部分をクリックすればインストール方法にジャンプ�
 | 5| ChromeOS  |[Linux開発環境][rfriends_chromeos]|〇|△|
 | 6| androidOS |[Termux][rfriends_termux]<br>[UserLAnd][rfriends_userland]|〇<br>-|△<br>-| 
 | 7| iOS       |なし||| 
-| 8| コンテナ   |[LXD][rfriends_lxd]<br>[Docker][rfriends_docker]|〇<br>〇|〇<br>△| 
+| 8| コンテナ   |[LXD][rfriends_lxd]<br>[Docker][rfriends_docker]|〇<br>〇|〇<br>〇| 
   
   
 ## rfriends3スクリーンショット  
