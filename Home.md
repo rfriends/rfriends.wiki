@@ -4,7 +4,7 @@ rfriends3の詳細な使い方は、以下のマニュアルを参照してく�
 https://github.com/rfriends/rfriends3/wiki  
   
 初版：2023/07/12  
-改版：2025/01/04  
+改版：2025/01/22  
   
 OS(詳細)部分をクリックすればインストール方法にジャンプできます。  　
 > [!NOTE]
@@ -14,7 +14,7 @@ OS(詳細)部分をクリックすればインストール方法にジャンプ�
 |#  |OS        |OS(詳細)| Lighttpd|samba| 
 |:--:|:------   | :-------------------------------------- |:--:|:--:| 
 | 1| Windows   |[Windows][rfriends_windows]<br>[WSL+Ubuntu][rfriends_wsl]|-<br>〇|〇<br>△| 
-| 2| macOS     |[macOS][rfriends_macos]|△|〇|
+| 2| macOS     |[macOS][rfriends_macos]|△|△|
 | 3| Linux     |[Ubuntu/debian][rfriends_ubuntu]<br>[Stream 9][rfriends_stream9]<br>[arch][rfriends_arch]|〇<br>〇<br>〇|〇<br>〇<br>〇| 
 | 4| RaspiOS   |[RaspberryPi][rfriends_raspberrypi]<br>[Volumio][rfriends_volumio]<br>[MoOde Player][rfriends_moode]|〇<br>〇<br>〇|〇<br>〇<br>〇| 
 | 5| ChromeOS  |[Linux開発環境][rfriends_chromeos]|〇|△|
