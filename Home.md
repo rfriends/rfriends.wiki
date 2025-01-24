@@ -15,7 +15,7 @@ OS(詳細)部分をクリックすればインストール方法にジャンプ�
 |:--:|:------   | :-------------------------------------- |:--:|:--:| 
 | 1| Windows   |[Windows][rfriends_windows]<br>[WSL+Ubuntu][rfriends_wsl]|-<br>〇|〇<br>△| 
 | 2| macOS     |[macOS][rfriends_macos]|△|△|
-| 3| Linux     |[Ubuntu/debian][rfriends_ubuntu]<br>[Stream 9][rfriends_stream9]<br>[arch][rfriends_arch]|〇<br>〇<br>〇|〇<br>〇<br>〇| 
+| 3| Linux     |[Ubuntu/debian][rfriends3_core]<br>[Stream 9][rfriends3_core]<br>[arch][rfriends3_core]|〇<br>〇<br>〇|〇<br>〇<br>〇| 
 | 4| RaspiOS   |[RaspberryPi][rfriends_raspberrypi]<br>[Volumio][rfriends_volumio]<br>[MoOde Player][rfriends_moode]|〇<br>〇<br>〇|〇<br>〇<br>〇| 
 | 5| ChromeOS  |[Linux開発環境][rfriends_chromeos]|〇|△|
 | 6| androidOS |[Termux][rfriends_termux]<br>[UserLAnd][rfriends_userland]|〇<br>-|△<br>-| 
@@ -30,6 +30,7 @@ OS(詳細)部分をクリックすればインストール方法にジャンプ�
 [rfriends_windows]:https://github.com/rfriends/rfriends_windows
 [rfriends_wsl]:https://github.com/rfriends/rfriends_wsl
 [rfriends_macos]:https://github.com/rfriends/rfriends_macos
+[rfriends3_core]:https://github.com/rfriends/rfriends3_core
 [rfriends_ubuntu]:https://github.com/rfriends/rfriends_ubuntu
 [rfriends_stream9]:https://github.com/rfriends/rfriends_stream9
 [rfriends_arch]:https://github.com/rfriends/rfriends_arch
