@@ -11,16 +11,16 @@ OS(詳細)部分をクリックすればインストール方法にジャンプ�
 > Lighttpdが非サポートの場合はビルトインサーバになります。  
 > sambaが△の場合はポートフォワーディングが必要になります。
   
-|#  |OS        |OS(詳細)| Lighttpd|samba| 
-|:--:|:------   | :-------------------------------------- |:--:|:--:| 
-| 1| Windows   |[Windows][rfriends_windows]<br>[WSL+Ubuntu][rfriends_wsl]|-<br>〇|〇<br>△| 
-| 2| macOS     |[macOS][rfriends_macos]|△|△|
-| 3| Linux     |[Ubuntu/debian][rfriends3_core]<br>[Stream 9/Rocky][rfriends3_core]<br>[arch][rfriends3_core]|〇<br>〇<br>〇|〇<br>〇<br>〇| 
-| 4| RaspiOS   |[RaspberryPi][rfriends_raspberrypi]<br>[Volumio][rfriends_volumio]<br>[MoOde Player][rfriends_moode]|〇<br>〇<br>〇|〇<br>〇<br>〇| 
-| 5| ChromeOS  |[Linux開発環境][rfriends_chromeos]|〇|△|
-| 6| androidOS |[Termux][rfriends_termux]<br>[UserLAnd][rfriends_userland]|〇<br>〇|△<br>△| 
-| 7| iOS       |なし||| 
-| 8| コンテナ   |[LXD][rfriends_lxd]<br>[Docker][rfriends_docker]|〇<br>〇|△<br>△| 
+|#  |OS        |OS(詳細)| Lighttpd|samba|ポート転送の設定|
+|:--:|:------   | :-------------------------------------- |:--:|:--:|:--:| 
+| 1| Windows   |[Windows][rfriends_windows]<br>[WSL+Ubuntu][rfriends_wsl]|-<br>〇|〇<br>△|-<br>△| 
+| 2| macOS     |[macOS][rfriends_macos]|△|△|-|
+| 3| Linux     |[Ubuntu/debian][rfriends3_core]<br>[Stream 9/Rocky][rfriends3_core]<br>[arch][rfriends3_core]|〇<br>〇<br>〇|〇<br>〇<br>〇|-<br>-<br>-|  
+| 4| RaspiOS   |[RaspberryPi][rfriends_raspberrypi]<br>[Volumio][rfriends_volumio]<br>[MoOde Player][rfriends_moode]|〇<br>〇<br>〇|〇<br>〇<br>〇|-<br>-<br>-| 
+| 5| ChromeOS  |[Linux開発環境][rfriends_chromeos]|〇|△|〇|
+| 6| androidOS |[Termux][rfriends_termux]<br>[UserLAnd][rfriends_userland]|〇<br>〇|△<br>△|△<br>△|  
+| 7| iOS       |なし|||| 
+| 8| コンテナ   |[LXD][rfriends_lxd]<br>[Docker][rfriends_docker]|〇<br>〇|△<br>△|△<br>〇|  
   
   
 ## rfriends3スクリーンショット  
